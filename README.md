@@ -136,10 +136,10 @@ A：指令只影响思考过程。但思考方式会间接影响回复——角�
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=victorchen96%2Fdeepseek_v4_rolepaly_instruct&type=date&legend=top-left">
+<a href="https://star-history.dera.page/#victorchen96/deepseek_v4_rolepaly_instruct&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=victorchen96/deepseek_v4_rolepaly_instruct&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=victorchen96/deepseek_v4_rolepaly_instruct&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=victorchen96/deepseek_v4_rolepaly_instruct&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://star-history.dera.page/svg?repos=victorchen96/deepseek_v4_rolepaly_instruct&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://star-history.dera.page/svg?repos=victorchen96/deepseek_v4_rolepaly_instruct&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=victorchen96/deepseek_v4_rolepaly_instruct&type=date&legend=top-left" />
  </picture>
 </a>
